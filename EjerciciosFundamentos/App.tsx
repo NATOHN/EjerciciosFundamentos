@@ -6,7 +6,7 @@ import FontAwesome6 from '@expo/vector-icons/FontAwesome6';
 
 // Función que retorna un saludo personalizado (uno solo, fijo)
 function saludar(nombre: string) {
-  return `Bienvenido ${nombre} a tu mundo gamer`;
+  return `Bienvenido ${nombre} tu setup te espera`;
 }
 
 export default function App() {
@@ -39,7 +39,9 @@ export default function App() {
   return (
     <View style={styles.container}>
       {/* Saludo personalizado */}
-      <Text style={styles.saludo}>{saludar(nombreUsuario)}</Text>
+      <Text style={styles.saludo}>
+  Bienvenido <Text style={styles.nombreDestacado}>{nombreUsuario}</Text> tu setup te espera
+</Text>
 
       {/* Tarjeta de estado según edad */}
       <View style={styles.cardEstado}>
@@ -86,6 +88,10 @@ const styles = StyleSheet.create({
     color: "#1F2937",
     textAlign: "center",
     marginBottom: 24,
+  },
+  nombreDestacado: {
+    color: "#df0202",
+    fontWeight: "900",
   },
   cardEstado: {
     flexDirection: "row",
@@ -136,7 +142,7 @@ const styles = StyleSheet.create({
     width: 320,
   },
   numeroCirculo: {
-    backgroundColor: "#dd6b6b",
+    backgroundColor: "#d87878",
     width: 28,
     height: 28,
     borderRadius: 14,
